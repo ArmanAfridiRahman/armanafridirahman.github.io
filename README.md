@@ -26,4 +26,4 @@ they are updated automatically, so changes are not made in this repository.
 
 ## Reach me
 
-armanafridirahman@iyacon.io · [LinkedIn](https://linkedin.com/in/arman-afridi-rahman)
+armanafridirahman@iyacon.io · [LinkedIn](https://linkedin.com/in/arman-afridi-rahman) · [Facebook](https://www.facebook.com/ArmanAfridi86) · [X](https://x.com/armanafridi_)
